@@ -1,6 +1,8 @@
 # cookingcompanion
 
-A new Flutter project.
+CookingCompanion
+
+CookingCompanion is a Flutter-based recipe management app that allows users to create, view, and manage recipes with a clean and cute UI. The app uses Firebase Firestore for storing recipe data and Supabase Storage for uploading and storing recipe images.
 
 ## Getting Started
 
